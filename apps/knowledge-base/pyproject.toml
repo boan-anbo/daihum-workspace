@@ -1,0 +1,17 @@
+[project]
+name = "knowledge-base"
+version = "0.1.0"
+description = "Local knowledge base using LlamaIndex + llama.cpp"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "llama-index-core>=0.12.0",
+    "llama-index-embeddings-huggingface>=0.5.0",
+    "llama-index-llms-openai-like>=0.3.0",
+]
+
+[project.scripts]
+kb = "knowledge_base:main"
+
+[tool.uv]
+dev-dependencies = []

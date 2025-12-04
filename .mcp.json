@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dh-tools": {
+      "command": "uv",
+      "args": ["run", "mcp-demo/server.py"]
+    }
+  }
+}
